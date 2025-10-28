@@ -1,7 +1,7 @@
 #include <ESP8266WiFi.h>
 #define pinLed D0
   String ssid ="AAA";
-  String password = "";
+  String password = "3G8ZE7Bq";
   WiFiServer server(80);
   int estado = 0;
 
